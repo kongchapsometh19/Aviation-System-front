@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-aviation-navy: #0a192f;
+  --color-aviation-orange: #f5a623;
+  --color-aviation-slate: #f8fafc;
+}
+
+body {
+  margin: 0;
+  background-color: #0f172a;
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
