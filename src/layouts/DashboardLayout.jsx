@@ -33,7 +33,7 @@ export default function DashboardLayout() {
               <span className="text-sm font-medium">Terminal Overview</span>
             </Link>
 
-            {/* ◄── ប៊ូតុងចុចទៅកាន់ទំព័រគ្រប់គ្រងនិស្សិតអាកាសចរណ៍ */}
+            {}
             <Link
               to="/dashboard/students"
               className="flex items-center gap-3 px-4 py-2.5 rounded-lg hover:bg-slate-800 text-slate-300 hover:text-amber-500 transition-colors"
@@ -74,7 +74,7 @@ export default function DashboardLayout() {
         </header>
 
         <main className="p-8 flex-1 overflow-y-auto">
-          {/* ◄── ទីតាំងដែលសាច់កូដនៃទំព័រនីមួយៗ (ដូចជា StudentList) នឹងត្រូវយកមកចាក់បង្ហាញ */}
+          {}
           <Outlet />
         </main>
       </div>

@@ -18,7 +18,6 @@ export const AuthProvider = ({ children }) => {
 
   const login = async (email, password) => {
     try {
-      // បាញ់ទៅកាន់ផ្លូវស្អាតបាត: baseURL + v1/auth/login
       const response = await api.post("v1/auth/login", { email, password });
       const { access_token, user: userData } = response.data.data;
 
@@ -27,9 +26,7 @@ export const AuthProvider = ({ children }) => {
       setUser(userData);
       return { success: true };
     } catch (error) {
-      // ចាប់យកសារពិតប្រាកដដែលហូរចេញពី Laravel Validator
-      const message =
-        error.response?.data?.message || "Invalid academic credentials.";
+      error.response?.data?.message || "Invalid academic credentials.";
       return { success: false, error: message };
     }
   };
@@ -40,7 +37,6 @@ export const AuthProvider = ({ children }) => {
     } catch (err) {
       console.error("Session terminated via client cleanup.");
     } finally {
-      // បោសសម្អាត LocalStorage ទោះបីជា API បរាជ័យឬជោគជ័យក៏ដោយ
       localStorage.removeItem("caams_token");
       localStorage.removeItem("caams_user");
       setUser(null);

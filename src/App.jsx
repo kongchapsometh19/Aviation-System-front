@@ -7,10 +7,10 @@ import {
 } from "react-router-dom";
 import { AuthProvider } from "./contexts/AuthContext";
 import Login from "./pages/Login";
-import DashboardLayout from "./layouts/DashboardLayout"; // ◄── Import Layout ថ្មី
-import StudentList from "./views/academic/StudentList"; // ◄── Import ទំព័របញ្ជីឈ្មោះសិស្សដែលយើងទើបបង្កើតមុននេះ
+import DashboardLayout from "./layouts/DashboardLayout"; 
+import StudentList from "./views/academic/StudentList"; 
 
-// បង្កើត Component សម្រាប់បង្ហាញទំព័រដើម Dashboard Overview ជាបណ្តោះអាសន្ន
+
 const DashboardOverview = () => (
   <div className="max-w-xl space-y-2">
     <h1 className="text-3xl font-bold text-amber-500">
@@ -31,12 +31,12 @@ export default function App() {
           {/* Public Route */}
           <Route path="/login" element={<Login />} />
 
-          {/* ◄── Guarded Structural Ecosystem Layout */}
+          {/* Guarded Structural Ecosystem Layout */}
           <Route path="/dashboard" element={<DashboardLayout />}>
-            {/* ទំព័រដើមពេលចូលទៅកាន់ /dashboard */}
+            {/* /dashboard */}
             <Route index element={<DashboardOverview />} />
 
-            {/* ទំព័រ /dashboard/students */}
+            {/* /dashboard/students */}
             <Route path="students" element={<StudentList />} />
           </Route>
 

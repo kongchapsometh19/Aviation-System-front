@@ -36,7 +36,7 @@ const TerminalOverview = () => {
         </p>
       </div>
 
-      {/* ផ្ទាំង Stats Cards Grid Layout (Number 2) */}
+      {}
       <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
         {/* កាតទី ១: ចំនួនសិស្សសរុប */}
         <div className="p-5 bg-slate-800/30 border border-slate-800/80 rounded-xl hover:border-slate-700/50 transition-all">
@@ -49,7 +49,7 @@ const TerminalOverview = () => {
           <p className="text-xs text-slate-500 mt-1">Active in roster</p>
         </div>
 
-        {/* កាតទី ២: ម៉ោងហោះហើរសរុប */}
+        {}
         <div className="p-5 bg-slate-800/30 border border-slate-800/80 rounded-xl hover:border-slate-700/50 transition-all">
           <div className="text-xs text-slate-400 uppercase font-semibold tracking-wider">
             Accumulated Hours
@@ -60,7 +60,7 @@ const TerminalOverview = () => {
           <p className="text-xs text-emerald-500/70 mt-1">Total academy logs</p>
         </div>
 
-        {/* កាតទី ៣: លិខិតសុខភាព Class 1 */}
+        {}
         <div className="p-5 bg-slate-800/30 border border-slate-800/80 rounded-xl hover:border-slate-700/50 transition-all">
           <div className="text-xs text-slate-400 uppercase font-semibold tracking-wider">
             Medical (Class 1)
@@ -71,7 +71,7 @@ const TerminalOverview = () => {
           <p className="text-xs text-amber-500/60 mt-1">Commercial fitness</p>
         </div>
 
-        {/* កាតទី ៤: គណនីប្រើប្រាស់សរុប */}
+        {}
         <div className="p-5 bg-slate-800/30 border border-slate-800/80 rounded-xl hover:border-slate-700/50 transition-all">
           <div className="text-xs text-slate-400 uppercase font-semibold tracking-wider">
             System Users

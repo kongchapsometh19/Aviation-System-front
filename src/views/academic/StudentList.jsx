@@ -3,11 +3,10 @@ import api from "../../services/api";
 
 const StudentList = () => {
   const [students, setStudents] = useState([]);
-  const [availableUsers, setAvailableUsers] = useState([]); // ◄── ថែមនេះសម្រាប់ទុកបញ្ជីឈ្មោះ Users ទំនេរ
-  const [loading, setLoading] = useState(true);
+  const [availableUsers, setAvailableUsers] = useState([]); 
   const [error, setError] = useState(null);
 
-  // States សម្រាប់គ្រប់គ្រងការបង្កើតសិស្សថ្មី
+  
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [submitLoading, setSubmitLoading] = useState(false);
   const [formData, setFormData] = useState({
@@ -20,7 +19,7 @@ const StudentList = () => {
 
   useEffect(() => {
     fetchStudents();
-    fetchAvailableUsers(); // ◄── រត់ទាញយកបញ្ជីឈ្មោះ User ពេលដំបូង
+    fetchAvailableUsers(); 
   }, []);
 
   const fetchStudents = async () => {
@@ -37,10 +36,10 @@ const StudentList = () => {
     }
   };
 
-  // មុខងារទាញយក Users ដែលមិនទាន់មានគណនី Student (ការពារការវាយលេខ ID ខុស)
+  
   const fetchAvailableUsers = async () => {
     try {
-      // ប្រសិនបើមិនទាន់មាន API នេះ Chapsometh អាចដកចេញសិនបាន ប៉ុន្តែវាល្អសម្រាប់ទប់ស្កាត់ Error
+      
       const response = await api.get("v1/academic/available-users");
       setAvailableUsers(response.data.data || []);
     } catch (err) {
@@ -72,11 +71,10 @@ const StudentList = () => {
           spl_number: "",
           total_flight_hours: "0.00",
         });
-        fetchAvailableUsers(); // ទាញយកឈ្មោះដែលនៅសល់ឡើងវិញ
-      }
+        fetchAvailableUsers();
       setSubmitLoading(false);
     } catch (err) {
-      // ចាប់យកសារ Error ជាក់លាក់ពី MySQL Backend មកបង្ហាញចំៗ
+      
       const backendError = err.response?.data?.error;
       const backendMessage = err.response?.data?.message;
 
@@ -177,7 +175,7 @@ const StudentList = () => {
         </table>
       </div>
 
-      {/* ==================== ផ្ទាំង POPUP MODAL FORM ==================== */}
+      {}
       {isModalOpen && (
         <div className="fixed inset-0 bg-slate-950/80 backdrop-blur-sm flex justify-center items-center z-50 p-4">
           <div className="bg-slate-900 border border-slate-800 w-full max-w-md rounded-xl p-6 shadow-2xl">
@@ -194,7 +192,7 @@ const StudentList = () => {
                   User Account Selection
                 </label>
                 {availableUsers.length > 0 ? (
-                  /* ប្រសិនបើមានទិន្នន័យបញ្ជីឈ្មោះ វានឹងបង្ហាញជា Dropdown ស្អាតតែម្តង */
+                  
                   <select
                     name="user_id"
                     required
@@ -210,7 +208,7 @@ const StudentList = () => {
                     ))}
                   </select>
                 ) : (
-                  /* បើមិនទាន់មាន API ទាញឈ្មោះទេ គឺទុកប្រឡោះវាយលេខ ID ដដែល ប៉ុន្តែប្តូរជាលេខសាមញ្ញ */
+                 
                   <input
                     type="number"
                     name="user_id"
